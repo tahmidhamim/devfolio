@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../data/site";
+
+const skills = [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "SQL",
+    "HTML",
+    "CSS",
+    "SASS",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Git",
+    "GitHub",
+    "REST APIs",
+    "GraphQL",
+    "Docker",
+    "Kubernetes",
+];
+---
+
+<BaseLayout title="About">
+    <h1>About Me</h1>
+    <p>{site.bio}</p>
+    <h2>Skills</h2>
+    <div class="tags">
+        {skills.map((skill) => (
+            <span class="tag">{skill}</span>
+        ))}
+    </div>
+</BaseLayout>
